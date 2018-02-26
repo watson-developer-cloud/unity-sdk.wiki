@@ -1,5 +1,3 @@
-Change Log
-==========
 ## Version 2.0.0
 _2017-11-20_ MAJOR RELEASE, BREAKING CHANGES
 * New: Implemented error callbacks in each call
