@@ -1,3 +1,10 @@
+## Unreleased changes in `develop` branch
+* New: External credentials in integration tests.
+* New: Documentation on publishing a release.
+* Fixed: Visual Recognition Classify method sends byte[] data in form data instead of body data.
+* Deprecated: Document Conversion - Please use Discovery.
+* Removed: Language Translation - Please use Langauge Translator.
+
 ## Version 2.0.0
 _2017-11-20_ MAJOR RELEASE, BREAKING CHANGES
 * New: Implemented error callbacks in each call
