@@ -3,6 +3,7 @@
 * New: External credentials in integration tests.
 * New: Documentation on publishing a release.
 * Fixed: Visual Recognition Classify method sends byte[] data in form data instead of body data.
+* Fixed: Redirect Speech to Text streaming requests to TLS 1.0 streaming endpoint.
 * Deprecated: Document Conversion - Please use Discovery.
 * Removed: Language Translation - Please use Langauge Translator.
 
