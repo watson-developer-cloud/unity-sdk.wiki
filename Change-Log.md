@@ -1,5 +1,5 @@
-## Unreleased changes
-### develop
+## Version 2.1.0
+* New: Abstract Watson Assistant service.
 * New: External credentials in integration tests.
 * New: Documentation on publishing a release.
 * Fixed: Visual Recognition Classify method sends byte[] data in form data instead of body data.
