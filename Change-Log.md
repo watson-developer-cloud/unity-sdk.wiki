@@ -1,4 +1,5 @@
 ## Version 2.1.0
+_2018-03-16_
 * New: Abstract Watson Assistant service.
 * New: External credentials in integration tests.
 * New: Documentation on publishing a release.
