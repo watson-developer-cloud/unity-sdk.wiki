@@ -1,3 +1,7 @@
+## Unreleased Changes
+_2018-03-21_ `336-null-keyword-args`
+* Fixed: Speech to Text - Do not send keywords if they are not provided (https://github.com/watson-developer-cloud/unity-sdk/issues/336, https://github.com/watson-developer-cloud/unity-sdk/pull/340).
+
 ## Version 2.1.0
 _2018-03-16_
 * New: Abstract Watson Assistant service.
