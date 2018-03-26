@@ -1,7 +1,8 @@
 ## Unreleased Changes
 _2018-03-26_
-* Fixed: Created new branch for asset store releases with better documentation ([341](https://github.com/watson-developer-cloud/unity-sdk/issues/341)[asset-store-release](https://github.com/watson-developer-cloud/unity-sdk/tree/asset-store-release))
+* Fixed: Created new branch for asset store releases with better documentation ([341](https://github.com/watson-developer-cloud/unity-sdk/issues/341), [asset-store-release](https://github.com/watson-developer-cloud/unity-sdk/tree/asset-store-release))
 * Fixed: Platform specific compilation for Unity Web Request ([335](https://github.com/watson-developer-cloud/unity-sdk/issues/335)[346](https://github.com/watson-developer-cloud/unity-sdk/pull/346))
+
 _2018-03-20_
 * Fixed: Speech to Text - Do not send keywords if they are not provided ([336](https://github.com/watson-developer-cloud/unity-sdk/issues/336), [340](https://github.com/watson-developer-cloud/unity-sdk/pull/340)).
 
