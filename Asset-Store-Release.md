@@ -11,3 +11,4 @@ For Asset Store releases, pull the latest release into the `asset-store-release`
     - [ ] Add `<br />` before each `*` to break up services
     - [ ] Remove `/` before each url in the services
     - [ ] Append `/index.html` to each url in the services
+- [ ] Remove `SupportingFiles` directory after documentation is complete
