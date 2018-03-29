@@ -1,9 +1,11 @@
 ## Unreleased Changes
+_218-03-29_
+* Removed: Tradeoff Analytics ([352](https://github.com/watson-developer-cloud/unity-sdk/pull/352))
+* Removed: Retrieve and Rank ([352](https://github.com/watson-developer-cloud/unity-sdk/pull/352))
+* Removed: Document Conversion ([352](https://github.com/watson-developer-cloud/unity-sdk/pull/352))
+
 _2018-03-28_
 * Removed: Alchemy API ([350](https://github.com/watson-developer-cloud/unity-sdk/pull/350))
-* Removed: Tradeoff Analytics
-* Removed: Retrieve and Rank
-* Removed: Document Conversion
 * Fixed: Added `result_index` to Speech to Text response ([347](https://github.com/watson-developer-cloud/unity-sdk/issues/347), [349](https://github.com/watson-developer-cloud/unity-sdk/pull/349))
 * Enhanced: Made credentials, url and versionDates accessible in the inspector in all examples ([342](https://github.com/watson-developer-cloud/unity-sdk/issues/342), [351](https://github.com/watson-developer-cloud/unity-sdk/pull/351))
 
