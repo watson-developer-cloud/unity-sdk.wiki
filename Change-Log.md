@@ -1,4 +1,6 @@
 ## Unreleased Changes
+None
+
 ## Version 2.2.0
 _2018-04-09_
 * New: Updated Visual Recognition with Core ML support ([4182](https://zenhub.innovate.ibm.com/app/workspace/o/watson/developer-experience/issues/4182), [357](https://github.com/watson-developer-cloud/unity-sdk/pull/357)).
