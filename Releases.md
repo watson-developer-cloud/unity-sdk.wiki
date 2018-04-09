@@ -15,3 +15,6 @@ Publish Release
 - Create a pull request to merge rc branch to master. After all checks have passed, merge the PR.
 - Publish release.
 - Create a pull request to merge rc branch into the development branch.
+
+Documentation
+- Documentation generation is done through Sandcastle Documentation (Windows only). Because Unity Visual Studio projects will not allow you to export xml documentation, a workaround project has been created and Taj can generate the documentation.
