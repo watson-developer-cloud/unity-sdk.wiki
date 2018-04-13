@@ -1,5 +1,6 @@
 ## Unreleased Changes
-None
+_2018-04-13_
+* Fixed: Unresolved errors hidden by ifdefs ([368](https://github.com/watson-developer-cloud/unity-sdk/issues/368), [#369](https://github.com/watson-developer-cloud/unity-sdk/pull/369))
 
 ## Version 2.2.1
 * Fixed: Serialization/Deserialization of generic object in the `assistant` service([361](https://github.com/watson-developer-cloud/unity-sdk/issues/361), [363](https://github.com/watson-developer-cloud/unity-sdk/pull/363)).
