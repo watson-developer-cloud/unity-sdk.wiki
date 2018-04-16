@@ -4,7 +4,7 @@ None.
 ## Version 2.2.2
 _2018-04-16_
 * New: Send custom request headers and access response headers via `customData` object ([#4310](https://github.ibm.com/Watson/developer-experience/issues/4310), [#362](https://github.com/watson-developer-cloud/unity-sdk/pull/362)).
-* New: Updated namespace for `WebSocket-Sharp` to avoid collisions with other plugins ([334](https://github.com/watson-developer-cloud/unity-sdk/issues/334), [#362](https://github.com/watson-developer-cloud/unity-sdk/pull/362)).
+* New: Updated namespace for `WebSocket-Sharp` to avoid collisions with other plugins ([#334](https://github.com/watson-developer-cloud/unity-sdk/issues/334), [#362](https://github.com/watson-developer-cloud/unity-sdk/pull/362)).
 * Fixed: Unresolved errors hidden by `#ifdef` ([#368](https://github.com/watson-developer-cloud/unity-sdk/issues/368), [#369](https://github.com/watson-developer-cloud/unity-sdk/pull/369))
 
 ## Version 2.2.1
