@@ -1,6 +1,10 @@
 ## Unreleased Changes
-_2018-04-13_
-* Fixed: Unresolved errors hidden by ifdefs ([#368](https://github.com/watson-developer-cloud/unity-sdk/issues/368), [#369](https://github.com/watson-developer-cloud/unity-sdk/pull/369))
+None.
+
+## Version 2.2.2
+_2018-04-16_
+* New: Send custom request headers and access response headers via `customData` object ([#4310](https://github.ibm.com/Watson/developer-experience/issues/4310), [#362](https://github.com/watson-developer-cloud/unity-sdk/pull/362)).
+* Fixed: Unresolved errors hidden by `#ifdef` ([#368](https://github.com/watson-developer-cloud/unity-sdk/issues/368), [#369](https://github.com/watson-developer-cloud/unity-sdk/pull/369))
 
 ## Version 2.2.1
 * Fixed: Serialization/Deserialization of generic object in the `assistant` service([#361](https://github.com/watson-developer-cloud/unity-sdk/issues/361), [#363](https://github.com/watson-developer-cloud/unity-sdk/pull/363)).
