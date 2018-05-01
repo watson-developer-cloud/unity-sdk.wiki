@@ -1,5 +1,12 @@
 ## Unreleased Changes
-None.
+_2018-05-01_
+* New: Warn user to InstallDefaultReactors() ([#328](https://github.com/watson-developer-cloud/unity-sdk/issues/328), [#380](https://github.com/watson-developer-cloud/unity-sdk/pull/380)).
+
+_2018-04-27_
+* New: Revised WSConnector for TLS 1.2 support in upcoming Unity release ([#4230](https://github.ibm.com/Watson/developer-experience/issues/4230), [#379](https://github.com/watson-developer-cloud/unity-sdk/pull/379)).
+
+_2018-04-24_
+* New: Added support for IAM authentication ([#4291](https://github.ibm.com/Watson/developer-experience/issues/4291), [#377](https://github.com/watson-developer-cloud/unity-sdk/pull/377)).
 
 ## Version 2.2.2
 _2018-04-16_
