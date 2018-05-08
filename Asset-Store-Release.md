@@ -16,3 +16,7 @@ For Asset Store releases, pull the latest release into the `asset-store-release`
     ```
     public const string TRACKING_QUERY_PARAM = "cm_mmc=Display_UnitySDK-_-Developer_Innovation-_-WW_WW-_-unity_sdk_watson_dw";
     ```
+- [ ] In `README.html` revise the signup link
+    ```
+    <li>An IBM Cloud account. If you don't have one, <a href="http://console.bluemix.net/registration?cm_mmc=Display_UnitySDK-_-Developer_Innovation-_-WW_WW-_-unity_sdk_watson_dw">sign up</a>.</li>
+    ```
