@@ -1,5 +1,6 @@
 ## Unreleased Changes
-_2018-05-30_
+## Version 2.3.0
+_2018-05-31_
 * New: IAM support in Visual Recognition.
 * Fixed: Use non-region specific url for IamUrl.
 * Fixed: Authenticating with apikey sets the service url to `gateway-a`.
