@@ -3,7 +3,7 @@ None
 
 ## Version 2.4.1
 _2018-06-28_
-* Fixed: Removed unneeded UnityEditor dependencies, wrapped others in ifdev ([#405](https://github.com/watson-developer-cloud/unity-sdk/pull/405)).
+* Fixed: Removed unnecessary UnityEditor dependencies, wrapped others in ifdefs ([#405](https://github.com/watson-developer-cloud/unity-sdk/pull/405)).
 * Fixed: Updated ToneAnalyzer service data models ([#409](https://github.com/watson-developer-cloud/unity-sdk/pull/409)).
 * Fixed: Updated Speech to Text streaming endpoints for other regions ([#410](https://github.com/watson-developer-cloud/unity-sdk/pull/410)).
 * New: Added Language Translator v2 deprecation notice ([#411](https://github.com/watson-developer-cloud/unity-sdk/pull/411)).
