@@ -1,4 +1,4 @@
-For Asset Store releases, pull the latest release into the `asset-store-release` branch.
+For Asset Store releases, create a new branch from the `rc-version` branch and call it `as-version`.
 
 - [ ] Remove the Travis directory
 - [ ] Remove `.editorconfig`, `.travis.yml` and `Doxyfile`
