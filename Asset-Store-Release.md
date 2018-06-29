@@ -18,5 +18,5 @@ For Asset Store releases, pull the latest release into the `asset-store-release`
     ```
 - [ ] In `README.html` revise the signup link
     ```
-    <li>An IBM Cloud account. If you don't have one, <a href="http://console.bluemix.net/registration?target=/developer/watson&cm_mmc=Display_UnitySDK-_-Developer_Innovation-_-WW_WW-_-unity_sdk_watson_dw">sign up</a>.</li>
+    <li>You need an <a href="http://console.bluemix.net/registration?target=/developer/watson&cm_mmc=Display_UnitySDK-_-Developer_Innovation-_-WW_WW-_-unity_sdk_watson_dw">IBM Cloud</a> account.</li>
     ```
