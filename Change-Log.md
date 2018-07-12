@@ -1,5 +1,8 @@
 ## Unreleased Changes
 None
+## Version 2.5.0
+_2018-07-12_
+* Added: Support for Discovery Credentials operations.
 
 ## Version 2.4.1
 _2018-06-28_
