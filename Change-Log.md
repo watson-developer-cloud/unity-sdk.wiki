@@ -2,7 +2,8 @@
 None
 ## Version 2.5.0
 _2018-07-12_
-* Added: Support for Discovery Credentials operations.
+* New: Support for Discovery Credentials operations.
+* New: Rename the SDK to IBM Watson SDK for Unity.
 
 ## Version 2.4.1
 _2018-06-28_
