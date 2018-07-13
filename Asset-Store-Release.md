@@ -14,7 +14,7 @@ For Asset Store releases, create a new branch from the `rc-version` branch and c
 - [ ] Remove `SupportingFiles` directory after documentation is complete
 - [ ] In `Scripts/Utilities/Constants.cs` set the following
     ```
-    public const string TRACKING_QUERY_PARAM = "target=/developer/watson&cm_mmc=Display_UnitySDK-_-Developer_Innovation-_-WW_WW-_-unity_sdk_watson_dw";;
+    public const string TRACKING_QUERY_PARAM = "target=/developer/watson&cm_mmc=Display_UnitySDK-_-Developer_Innovation-_-WW_WW-_-unity_sdk_watson_dw";
     ```
 - [ ] In `README.html` revise the signup link
     ```
