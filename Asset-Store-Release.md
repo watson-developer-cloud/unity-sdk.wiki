@@ -7,7 +7,7 @@ For Asset Store releases, create a new branch from the `rc-version` branch and c
 - [ ] Remove `Docs` directory
 - [ ] Generate html documentation by running `SupportingFiles/convert-markdown-documentation.ps1`
 - [ ] Resolve all warnings
-- [ ] Revise Watson Services section of README.html
+- [ ] Revise Watson Services section of README.html (search for **To get started with the Watson Services**)
     - [ ] Add `<br />` before each `*` to break up services
     - [ ] Remove `/` before each url in the services
     - [ ] Append `/index.html` to each url in the services
