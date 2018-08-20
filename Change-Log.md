@@ -1,6 +1,10 @@
 ## Unreleased Changes
 None
 
+## Version 2.7.0
+_2018-08-16_
+* New: Support for `Events` and `Feedback` in Discovery.
+
 ## Version 2.6.0
 _2018-08-07_
 * New: Support for `disambiguation` and `mentions` in Assistant.
