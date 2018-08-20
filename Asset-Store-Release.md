@@ -1,7 +1,7 @@
 For Asset Store releases, create a new branch from the `rc-version` branch and call it `as-version`.
 
 - [ ] Remove the Travis directory
-- [ ] Remove `.editorconfig`, `.travis.yml` and `Doxyfile`
+- [ ] Remove `.editorconfig`, `.travis.yml`, `.releasec` and `Doxyfile`
 - [ ] Remove integration tests `Scripts/UnitTests`
 - [ ] Remove Sandcastle generator files `Scripts/Editor/Help`
 - [ ] Remove `Docs` directory
