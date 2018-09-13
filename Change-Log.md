@@ -1,6 +1,22 @@
 ## Unreleased Changes
 None
 
+# [2.8.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.7.0...v2.8.0) (2018-09-13)
+
+
+### Bug Fixes
+
+* **WSConnector:** Always use TLS 1.0 endpoint if users are not on .NET 4.6. ([7bc5dbf](https://github.com/watson-developer-cloud/unity-sdk/commit/7bc5dbf))
+* **WSConnector:** Do not change the endpoint to TLS 1.2 if explicitly set to TLS 1.0. ([34a1a43](https://github.com/watson-developer-cloud/unity-sdk/commit/34a1a43))
+* **WSConnector:** Do not use TLS 1.2 or TLS 1.1 if we are not using .NET 4.x ([93b56eb](https://github.com/watson-developer-cloud/unity-sdk/commit/93b56eb))
+* **WSConnector:** Removed http case for changing URLs, added pass through for unhandled URLs, Added warning to use US South instance or .NET 4.6 ([95f2f5a](https://github.com/watson-developer-cloud/unity-sdk/commit/95f2f5a))
+
+
+### Features
+
+* **Actions:** Add Actions to MessageResponse and OutputData ([0010ab5](https://github.com/watson-developer-cloud/unity-sdk/commit/0010ab5))
+* **ICP:** Allow basic auth when authenticating using apikey:icp-<apikey>, use basicauth if authenticating with tokenoptions with an icp-<apikey> ([700e198](https://github.com/watson-developer-cloud/unity-sdk/commit/700e198))
+
 ## Version 2.7.0
 _2018-08-16_
 * New: Support for `Events` and `Feedback` in Discovery.
