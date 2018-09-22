@@ -1,6 +1,13 @@
 ## Unreleased Changes
 None
 
+# [2.9.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.8.0...v2.9.0) (2018-09-22)
+
+
+### Features
+
+* **Assistant V2:** Generated Assistant V2 and applied manual changes ([75b97d2](https://github.com/watson-developer-cloud/unity-sdk/commit/75b97d2))
+
 # [2.8.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.7.0...v2.8.0) (2018-09-13)
 
 
