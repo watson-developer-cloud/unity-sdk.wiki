@@ -1,6 +1,15 @@
 ## Unreleased Changes
 None
 
+# [2.10.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.9.0...v2.10.0) (2018-10-10)
+
+
+### Features
+
+* **Conversation:** Deprecated Conversation service ([a63118c](https://github.com/watson-developer-cloud/unity-sdk/commit/a63118c))
+* **Discovery:** Updated Discovery Query and FederatedQuery to use POST endpoint, updated Environment data model ([917fdd4](https://github.com/watson-developer-cloud/unity-sdk/commit/917fdd4))
+* **Visual Recognition:** Deprecated legacy apikey ([3de47a6](https://github.com/watson-developer-cloud/unity-sdk/commit/3de47a6))
+
 # [2.9.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.8.0...v2.9.0) (2018-09-22)
 
 
