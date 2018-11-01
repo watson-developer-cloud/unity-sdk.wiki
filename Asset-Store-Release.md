@@ -21,4 +21,4 @@ For Asset Store releases, create a new branch from the `rc-version` branch and c
     <li>You need an <a href="http://console.bluemix.net/registration?target=/developer/watson&cm_mmc=Display_UnitySDK-_-Developer_Innovation-_-WW_WW-_-unity_sdk_watson_dw">IBM Cloud</a> account.</li>
     ```
 - [ ] Create a new version draft using Unity Asset Store Tools (only Taj and Mamoon have access to this for now)
-- [ ] For each version of Unity we want to support, upload the package to the Asset store. Typically we support Unity version 5.6 and up. Uploading seems to work better on OSX than on Windows.
+- [ ] For each version of Unity we want to support, upload the package to the Asset store. Typically we support Unity version 2017.1 and up. Uploading seems to work better on OSX than on Windows.
