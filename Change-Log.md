@@ -1,5 +1,14 @@
 ## Unreleased Changes
 None
+# [2.11.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.10.0...v2.11.0) (2018-11-01)
+
+
+### Features
+
+* **Discovery:** Added tokenization methods ([5ed6886](https://github.com/watson-developer-cloud/unity-sdk/commit/5ed6886))
+* **Speech to Text:** Added LanguageCustomizationId, deprecated CustomizationId ([6af8c69](https://github.com/watson-developer-cloud/unity-sdk/commit/6af8c69))
+* **WidgetData:** Remove unused Widget data types ([375a4c0](https://github.com/watson-developer-cloud/unity-sdk/commit/375a4c0))
+
 
 # [2.10.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.9.0...v2.10.0) (2018-10-10)
 
