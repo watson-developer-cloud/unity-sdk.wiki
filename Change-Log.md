@@ -1,5 +1,28 @@
-## Unreleased Changes
-None
+# [2.13.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.12.0...v2.13.0) (2019-01-18)
+
+
+### Bug Fixes
+
+* **Assistant V1:** Moved disabled field from CreateDialogNode to DialogNode ([69d497f](https://github.com/watson-developer-cloud/unity-sdk/commit/69d497f))
+* **assistant v2:** Added missing response headers to customData ([fd321e2](https://github.com/watson-developer-cloud/unity-sdk/commit/fd321e2))
+* **RESTConnector:** Added ifdef for certificate handler operations ([39509da](https://github.com/watson-developer-cloud/unity-sdk/commit/39509da))
+
+
+### Features
+
+* Disabled warnings in example files ([7761aa0](https://github.com/watson-developer-cloud/unity-sdk/commit/7761aa0))
+* **Assistant V1:** Added missing `disabled` field to `CreateDialogNode` ([20f80ac](https://github.com/watson-developer-cloud/unity-sdk/commit/20f80ac))
+* **Assistant V2:** Added missing `UserDefined` field to `MessageOutput` ([cad2c7b](https://github.com/watson-developer-cloud/unity-sdk/commit/cad2c7b))
+* **discovery v1:** Added support for gateway methods ([53a22ed](https://github.com/watson-developer-cloud/unity-sdk/commit/53a22ed))
+* **discovery v1:** Added support for stopwords ([562b245](https://github.com/watson-developer-cloud/unity-sdk/commit/562b245))
+* **speech to text v1:** Added Grammars support ([3bf6924](https://github.com/watson-developer-cloud/unity-sdk/commit/3bf6924))
+* **SpeechToText Examples:** Refactored WWW to UnityWebRequest ([41364cb](https://github.com/watson-developer-cloud/unity-sdk/commit/41364cb))
+* **Text to Speech:** Revised service to use the default US South URL if none is supplied ([96c1e4b](https://github.com/watson-developer-cloud/unity-sdk/commit/96c1e4b))
+* **visual recognition v3:** Added support for label language in DetectFaces ([bf89c0a](https://github.com/watson-developer-cloud/unity-sdk/commit/bf89c0a))
+
+
+
+
 # [2.11.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.10.0...v2.11.0) (2018-11-01)
 
 
