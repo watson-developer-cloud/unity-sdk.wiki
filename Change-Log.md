@@ -1,3 +1,48 @@
+## [2.14.1](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.14.0...v2.14.1) (2019-02-04)
+
+
+### Bug Fixes
+
+* **RESTConnector:** Properly parse version from operating system info ([bc80525](https://github.com/watson-developer-cloud/unity-sdk/commit/bc80525))
+
+
+
+
+
+# [2.14.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.13.2...v2.14.0) (2019-02-02)
+
+
+### Features
+
+* **All Services:** Enabled loading credentials from an external ibm-credentials.env file ([b56bacb](https://github.com/watson-developer-cloud/unity-sdk/commit/b56bacb))
+
+
+
+
+
+## [2.13.2](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.13.1...v2.13.2) (2019-01-21)
+
+
+### Bug Fixes
+
+* **bumpversion:** Install semantic release plugins ([ae8ca3a](https://github.com/watson-developer-cloud/unity-sdk/commit/ae8ca3a))
+* **bumpversion:** Revised release config ([42a807c](https://github.com/watson-developer-cloud/unity-sdk/commit/42a807c))
+
+
+
+
+
+## [2.13.1](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.13.0...v2.13.1) (2019-01-21)
+
+
+### Bug Fixes
+
+* **bumpversion:** Added --allow-dirty to the call to bumpversion ([5a5f7d3](https://github.com/watson-developer-cloud/unity-sdk/commit/5a5f7d3))
+
+
+
+
+
 # [2.13.0](https://github.com/watson-developer-cloud/unity-sdk/compare/v2.12.0...v2.13.0) (2019-01-18)
 
 
